@@ -1,6 +1,6 @@
 numpy
 scipy
-streamlit==1.67.0
+streamlit==1.69.0
 plotly
 matplotlib
 pytest
